@@ -1,0 +1,25 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#1e3a8a"/>
+  
+  <!-- Book cover design -->
+  <rect x="10" y="10" width="180" height="280" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+  
+  <!-- Decorative pattern -->
+  <circle cx="100" cy="60" r="30" fill="#60a5fa" opacity="0.5"/>
+  <circle cx="100" cy="60" r="20" fill="#93c5fd" opacity="0.7"/>
+  
+  <!-- Title area -->
+  <text x="100" y="140" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">
+    BUKU
+  </text>
+  <text x="100" y="170" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#dbeafe">
+    Perpustakaan Digital
+  </text>
+  
+  <!-- Footer -->
+  <rect x="10" y="250" width="180" height="40" fill="#1e3a8a"/>
+  <text x="100" y="275" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">
+    Koleksi Buku Terbaik
+  </text>
+</svg>
